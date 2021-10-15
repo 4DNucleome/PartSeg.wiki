@@ -7,7 +7,7 @@ PartSeg is not tested against python 3.10 because not all dependeted libraries a
 
 
 ### Python 3.9
-At the moment of writing this instruction `PyOpenGL-accelerate` still does not have released wheels for python 3.9. This extension build smoothly when you have installed developer tools on your machine. To find information about install developer tools on windows you may check this webpage https://biapol.github.io/blog/robert_haase/ms_build_tools/
+At the moment of writing, this instruction `PyOpenGL-accelerate` still does not have released wheels for python 3.9. This extension build smoothly when you have installed developer tools on your machine. To find information about install developer tools on windows you may check this webpage https://biapol.github.io/blog/robert_haase/ms_build_tools/
 
 If you do not have installed developer tools you may see text like this during installation:
 
@@ -19,5 +19,5 @@ If you do not have installed developer tools you may see text like this during i
   ERROR: Failed building wheel for PyOpenGL-accelerate
 ```
 
-Another option to install developer tools on your machine is to download wheels build by Christoph from his webpage www.lfd.uci.edu/~gohlke/pythonlibs/. This will work only for windows. 
+Another option to install developer tools on your machine is to download wheels build by Christoph from his webpage www.lfd.uci.edu/~gohlke/pythonlibs/. For `PyOpenGL-accelerate` and 64 bytes python it will be `PyOpenGL_accelerate‑3.1.5‑cp39‑cp39‑win_amd64.whl`. This will work only for windows. 
 
