@@ -1,9 +1,9 @@
-in general situation install of PartSeg using `pip install PartSeg` should run smoothly but there are known few problems for which solutions are described bellow:
+in general situation installation of PartSeg using `pip install PartSeg` should run smoothly, but there are known few problems for which solutions are described below:
 
 ## Known problems 
 
-### Python 3.10 
-PartSeg is not tested against python 3.10 because not all dependeted libraries are released fo python 3.10. Also this libraries which build process is not trivial. If you do not have enough experience to build libraries on your side then is suggest to change to python 3.8
+### Python 3.11 
+PartSeg is not tested against python 3.11 because not all dependent libraries are released for python 3.11. Also, this library that builds processes is not trivial. If you do not have enough experience to build libraries on your side, then it is suggested to change to python 3.10
 
 
 ### Python 3.9
